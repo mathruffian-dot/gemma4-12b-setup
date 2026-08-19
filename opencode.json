@@ -1,22 +1,64 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "model": "ollama/gemma4-12b",
+  "model": "ollama/gemma4:12b",
+  "small_model": "ollama/qwen2.5-coder:1.5b",
+  "tools": {
+    "*": false,
+    "read": true,
+    "list": true,
+    "glob": true,
+    "grep": true,
+    "edit": true,
+    "write": true,
+    "apply_patch": true,
+    "bash": true
+  },
   "provider": {
     "ollama": {
       "npm": "@ai-sdk/openai-compatible",
       "name": "Ollama (local)",
       "options": {
-        "baseURL": "http://localhost:11434/v1"
+        "baseURL": "http://localhost:11434/v1",
+        "apiKey": "ollama",
+        "timeout": 600000,
+        "chunkTimeout": 120000
       },
       "models": {
-        "gemma4-12b": {
-          "id": "gemma4:12b",
-          "name": "Gemma 4 12B",
-          "options": {
-            "num_ctx": 131072
+        "gemma4:12b": {
+          "name": "Gemma 4 12B (32K)",
+          "limit": {
+            "context": 32768,
+            "output": 4096
+          }
+        },
+        "qwen2.5-coder:1.5b": {
+          "name": "Qwen 2.5 Coder 1.5B",
+          "limit": {
+            "context": 16384,
+            "output": 2048
           }
         }
       }
+    }
+  },
+  "mcp": {
+    "obsidian": {
+      "enabled": false
+    },
+    "obsidian-ide": {
+      "enabled": false
+    },
+    "notebooklm": {
+      "enabled": false
+    },
+    "firebase": {
+      "enabled": false
+    },
+    "playwright": {
+      "enabled": false
+    },
+    "open-computer-use": {
+      "enabled": false
     }
   }
 }
