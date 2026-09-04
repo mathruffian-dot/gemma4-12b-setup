@@ -42,7 +42,7 @@
 
 ## 資料夾結構
 ```
-G:\我的雲端硬碟\2025_Gamma4_12B\
+<專案資料夾>\
 ├── CLAUDE.md              # 本專案設定檔
 ├── setup-gemma4.ps1       # Windows 一鍵安裝腳本
 └── opencode.json           # OpenCode 設定檔參考
@@ -52,7 +52,7 @@ G:\我的雲端硬碟\2025_Gamma4_12B\
 
 | 平台 | 路徑 / 位置 | 用途 |
 |------|-------------|------|
-| Google Drive | `G:\我的雲端硬碟\2025_Gamma4_12B\` | 主要工作目錄 |
+| Google Drive | `<專案資料夾>\` | 主要工作目錄 |
 | Obsidian | `2025_Gamma4_12B/` | 第二大腦與草稿 |
 | GitHub | `mathruffian-dot/gemma4-12b-setup` | 公開安裝指南（含自動腳本） |
 
